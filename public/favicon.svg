@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Caja Piura">
+  <defs><linearGradient id="g" x1="6" y1="7" x2="42" y2="42"><stop offset="0" stop-color="#005BAA"/><stop offset="1" stop-color="#002B55"/></linearGradient></defs>
+  <rect x="5" y="6" width="38" height="36" rx="12" fill="url(#g)"/>
+  <path d="M13 30.5c5.2-10.1 12.4-15.7 21.9-17.2 1.2-.2 2.1 1.1 1.5 2.1-4 7.4-10.5 12.2-19.5 14.5l-3.9.9Z" fill="#F4B000"/>
+  <path d="M15 33h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="33.5" cy="16.5" r="3.4" fill="#fff" opacity=".95"/>
+</svg>
